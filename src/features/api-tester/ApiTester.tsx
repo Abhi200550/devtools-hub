@@ -1,3 +1,4 @@
+import { formatResponse } from "./response";
 import { useState } from "react";
 import ToolTextarea from "../../components/tool/ToolTextarea";
 import Button from "../../ui/Button";
@@ -50,18 +51,7 @@ export default function ApiTester() {
       const endTime = performance.now();
       const timeMs = Math.round(endTime - startTime);
 
-      let dataStr = "";
-      const contentType = res.headers.get("content-type");
-      if (contentType && contentType.includes("application/json")) {
-        try {
-          const json = await res.json();
-          dataStr = JSON.stringify(json, null, 2);
-        } catch {
-          dataStr = await res.text();
-        }
-      } else {
-        dataStr = await res.text();
-      }
+      const dataStr = await formatResponse(res);
 
       setResponse({
         status: res.status,
