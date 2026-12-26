@@ -14,16 +14,16 @@
   "dependencies": {
     "@astrojs/react": "^5.0.4",
     "@tailwindcss/vite": "^4.2.4",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
     "astro": "^6.1.9",
     "fuse.js": "^7.3.0",
     "qrcode.react": "^4.2.0",
-    "react": "^19.2.5",
-    "react-dom": "^19.2.5",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
     "tailwindcss": "^4.2.4"
   },
   "devDependencies": {
-    "vite": "7.3.3"
+    "vite": "7.3.8"
   }
 }
